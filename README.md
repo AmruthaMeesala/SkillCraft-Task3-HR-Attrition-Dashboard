@@ -1,29 +1,59 @@
 # SkillCraft Technology Internship - Task 3
 
-## Objective
-Create an interactive HR Employee Attrition Dashboard using Power BI to analyze employee attrition and identify key factors contributing to employee turnover.
+# HR Employee Attrition Dashboard using Power BI
 
-## Tools Used
+## 📖 Project Overview
+
+This project presents an interactive HR Employee Attrition Dashboard built in Microsoft Power BI. The dashboard helps analyze employee attrition trends and identify factors influencing employee turnover.
+
+## 🎯 Objective
+
+Create an interactive dashboard that answers:
+
+"Why are employees leaving?"
+
+## 🛠 Tools Used
+
 - Microsoft Power BI
-- DAX
 - Power Query
+- DAX
 
-## Dashboard Features
-- KPI Cards
-  - Total Employees
-  - Employees Left
-  - Attrition Rate
-  - Average Age
+## 📊 Dashboard Features
+
+- Total Employees
+- Employees Left
+- Attrition Rate
+- Average Age
 - Attrition by Department
 - Attrition by Job Role
-- Attrition by Age Group
 - Attrition by Gender
-- Average Monthly Income by Attrition
-- Attrition by Years at Company
+- Attrition by Age Group
+- Average Monthly Income Analysis
+- Years at Company Analysis
 - Interactive Slicers
 
-## Key Insights
-- Analyze which departments have the highest employee attrition.
-- Compare attrition across different job roles and age groups.
-- Examine the relationship between monthly income and attrition.
-- Explore employee turnover based on years at the company.
+## 📂 Repository Contents
+
+- SkillCraft_Task3.pbix
+- Dashboard Preview.png
+- Demo Video
+- README.md
+
+## 📌 Key Insights
+
+- Identified departments with the highest attrition.
+- Compared employee turnover across job roles.
+- Analyzed the relationship between age, income, and attrition.
+- Enabled interactive filtering for detailed analysis.
+
+## 🎥 Demo
+
+A demonstration video is included in this repository.
+
+## 🚀 Skills Demonstrated
+
+- Power BI
+- DAX
+- Data Visualization
+- Dashboard Design
+- Business Intelligence
