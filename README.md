@@ -1,5 +1,4 @@
-# SkillCraft Technology Internship - Task 3
-
+# Employee Attrition & Workforce Insights Dashboard
 # HR Employee Attrition Dashboard using Power BI
 
 ## 📖 Project Overview
